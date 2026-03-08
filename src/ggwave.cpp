@@ -2049,7 +2049,7 @@ int GGWave::maxFramesPerTx(const Protocols & protocols, bool excludeMT) const {
     for (int i = 0; i < protocols.size(); ++i) {
         const auto & protocol = protocols[i];
         if (protocol.enabled == false) {
-            continue;
+            break;
         }
         if (excludeMT && protocol.extra > 1) {
             continue;
