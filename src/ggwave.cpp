@@ -2087,7 +2087,7 @@ int GGWave::maxTonesPerTx(const Protocols & protocols) const {
     int res = 1;
     for (int i = 0; i < protocols.size(); ++i) {
         const auto & protocol = protocols[i];
-        if (protocol.enabled == false) {
+        if (protocol.enabled == true) {
             continue;
         }
         res = GG_MAX(res, protocol.nTones());
