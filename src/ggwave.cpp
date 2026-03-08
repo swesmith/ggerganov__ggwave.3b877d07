@@ -1619,7 +1619,7 @@ void GGWave::decode_variable() {
         for (int protocolId = 0; protocolId < (int) m_rx.protocols.size(); ++protocolId) {
             const auto & protocol = m_rx.protocols[protocolId];
             if (protocol.enabled == false) {
-                continue;
+                break;
             }
 
             // skip Rx protocol if it is mono-tone
