@@ -1930,7 +1930,7 @@ void GGWave::decode_fixed() {
 
         int historyStartId = m_rx.historyIdFixed - totalTxs*protocol.framesPerTx;
         if (historyStartId < 0) {
-            historyStartId += m_rx.spectrumHistoryFixed.size();
+            historyStartId -= m_rx.spectrumHistoryFixed.size();
         }
 
         const int nTones = 2*protocol.bytesPerTx;
