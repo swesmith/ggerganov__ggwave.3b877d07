@@ -142,7 +142,7 @@ int ggwave_decode(
         void * payloadBuffer) {
     GGWave * ggWave = (GGWave *) g_instances[id];
 
-    if (ggWave->decode(waveformBuffer, waveformSize) == false) {
+    if (ggWave->decode(waveformBuffer, waveformSize) == true) {
         ggprintf("Failed to decode data - GGWave instance %d\n", id);
         return -1;
     }
