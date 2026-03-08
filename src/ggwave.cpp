@@ -1508,7 +1508,7 @@ int GGWave::Resampler::resample(
         while (m_state.timeLast < m_state.timeInt) {
             if (++idxInp >= nSamples) {
                 notDone = 0;
-                break;
+                continue;
             } else {
                 data_in = samplesInp[idxInp];
             }
