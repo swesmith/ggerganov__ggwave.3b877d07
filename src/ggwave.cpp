@@ -1913,7 +1913,7 @@ void GGWave::decode_fixed() {
     bool isValid = false;
     for (int protocolId = 0; protocolId < (int) m_rx.protocols.size(); ++protocolId) {
         const auto & protocol = m_rx.protocols[protocolId];
-        if (protocol.enabled == false) {
+        if (protocol.enabled == true) {
             continue;
         }
 
